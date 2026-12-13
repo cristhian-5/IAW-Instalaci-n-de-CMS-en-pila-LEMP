@@ -2,7 +2,6 @@
 
 **Autor:** Cristhian Carvajal Barragán  
 **Módulo:** ASIR  
-**Enlace al Screencast:** [Ver vídeo de demostración aquí](AQUI_PEGA_EL_ENLACE_DE_TU_VIDEO_YOUTUBE_O_DRIVE)
 
 ---
 
